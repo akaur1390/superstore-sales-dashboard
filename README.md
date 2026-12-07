@@ -1,7 +1,6 @@
 # superstore-sales-dashboard
 "Excel sales dashboard built with Power Query, Power Pivot and PivotTables"
 # Superstore Sales Dashboard
-
 An interactive Excel dashboard analysing four years of US retail sales (2014–2017).
 
 ## Key findings
