@@ -38,5 +38,5 @@ Data cleaning, data modelling, DAX measures, PivotTables, dashboard design, busi
 Superstore dataset from [Kaggle](https://www.kaggle.com).
 
 ## Files
-- `Sales_Clean_Dashboard.xlsx` – the final dashboard
+- `Superstore_Sales_Dashboard.xlsx` – the final dashboard
 - `Dashboard.png` – screenshot of the dashboard
