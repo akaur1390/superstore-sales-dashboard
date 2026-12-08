@@ -1,5 +1,6 @@
 # Superstore Sales Dashboard
 An interactive Excel dashboard analysing four years of US retail sales (2014–2017) with Power Query, Power Pivot and PivotTables.
+![Dashboard](Dashboard.png)
 
 ## Key findings
 - Total sales of $2.30M with a 12.5% profit margin.
