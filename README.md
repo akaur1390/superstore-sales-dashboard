@@ -11,7 +11,6 @@ An interactive Excel dashboard analysing four years of US retail sales (2014–2
 - Orders with discounts above 20% lose money (about -$135K combined).
 - Recommendation: review discount rules above 20%, starting with Tables and Bookcases.
 
-*Note: sales figures are after discount. The data has no cost column, so the discount link shows an association, not proof of cause.*
 
 ## Tools used
 - Excel Power Query (data cleaning)
@@ -26,7 +25,7 @@ An interactive Excel dashboard analysing four years of US retail sales (2014–2
 5. Built 8 charts, KPI cards and slicers connected to every PivotTable.
 
 ## How to use
-1. Click `report.xlsx` above, then click **Download raw file**.
+1. Click `Superstore_Sales_Dashboard.xlsx` above, then click **Download raw file**.
 2. Open it in Excel 2016 or later (or Microsoft 365).
 3. Go to the **Dashboard** sheet and use the slicers (Year, Region, Category, Segment).
 4. To refresh, go to **Data → Refresh All**.
