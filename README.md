@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard analysing four years of US retail sales (2014–2017) with Power Query, Power Pivot and PivotTables.
 
-![Dashboard](Dashboard.png)
+![Dashboard](Dashboard1.png)
 
 ## Key findings
 - Total sales of $2.30M with a 12.5% profit margin.
@@ -39,4 +39,4 @@ Superstore dataset from [Kaggle](https://www.kaggle.com).
 
 ## Files
 - `Superstore_Sales_Dashboard.xlsx` – the final dashboard
-- `Dashboard.png` – screenshot of the dashboard
+- `Dashboard1.png` – screenshot of the dashboard
